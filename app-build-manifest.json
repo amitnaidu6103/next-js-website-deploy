@@ -1,0 +1,783 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/app/_not-found/page-d32dab383778e9dc.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/css/7e7d96b1e6991756.css",
+      "static/css/4d8f456500185ac1.css",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/2253-44438515da097018.js",
+      "static/chunks/app/layout-7ffc10ac2bcf71a8.js"
+    ],
+    "/about/code-of-conduct/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/about/code-of-conduct/page-b457b39abf1cdcbf.js"
+    ],
+    "/about/committees/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/9577-f91e1427a3723698.js",
+      "static/chunks/4692-4fce506853e72813.js",
+      "static/chunks/app/about/committees/page-1c8158814106c9ac.js"
+    ],
+    "/about/director-message/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/about/director-message/page-80cf55ac920021d9.js"
+    ],
+    "/about/director-foreign-affairs-message/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/about/director-foreign-affairs-message/page-2155b7e0be3b837c.js"
+    ],
+    "/about/governing-council/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/about/governing-council/page-61432ac9980da19c.js"
+    ],
+    "/about/infrastructure/computer-labs/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/app/about/infrastructure/computer-labs/page-db50e26e265af7ad.js"
+    ],
+    "/about/infrastructure/hostel-facility/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/app/about/infrastructure/hostel-facility/page-c3c8bbb74d1a494f.js"
+    ],
+    "/about/infrastructure/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/about/infrastructure/page-c5eb15229244d67e.js"
+    ],
+    "/about/infrastructure/transportation/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/about/infrastructure/transportation/page-b81017492213a987.js"
+    ],
+    "/about/policies/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/about/policies/page-6d698943eeb61c67.js"
+    ],
+    "/about/organogram/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/about/organogram/page-fb2a82e2ec7be640.js"
+    ],
+    "/about/sscmr/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/about/sscmr/page-9cefac86dcd43f6a.js"
+    ],
+    "/about/strategic-plan/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/about/strategic-plan/page-81abae7088a058af.js"
+    ],
+    "/about/trustee-message/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/about/trustee-message/page-ede588f7f1776347.js"
+    ],
+    "/about/vision/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/2149-6af38dd7fdf90caf.js",
+      "static/chunks/app/about/vision/page-49889aaf54e99431.js"
+    ],
+    "/academics/add-ons/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/academics/add-ons/page-41e0e057bf714ead.js"
+    ],
+    "/academics/calendar/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/academics/calendar/page-cb058444e90a1d15.js"
+    ],
+    "/academics/feedback/form/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/9577-f91e1427a3723698.js",
+      "static/chunks/9585-db0673240a4db14f.js",
+      "static/chunks/6601-5aee717ecaab3f1f.js",
+      "static/chunks/app/academics/feedback/form/page-42e147e6f4f88a06.js"
+    ],
+    "/academics/obe/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/academics/obe/page-9531a4012b985155.js"
+    ],
+    "/academics/feedback/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/academics/feedback/page-c62336af91723c32.js"
+    ],
+    "/academics/syllabus/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/academics/syllabus/page-91248393649af08e.js"
+    ],
+    "/accreditation/iqac/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/accreditation/iqac/page-fe4f6ceaabea3e03.js"
+    ],
+    "/accreditation/naac/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/accreditation/naac/page-4fc742832d844048.js"
+    ],
+    "/accreditation/iso/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/accreditation/iso/page-2de54bba71468a57.js"
+    ],
+    "/accreditation/nba/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/accreditation/nba/page-0c51f36ab194c6db.js"
+    ],
+    "/admission/application/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/9577-f91e1427a3723698.js",
+      "static/chunks/9585-db0673240a4db14f.js",
+      "static/chunks/app/admission/application/page-e72d304adbbb140e.js"
+    ],
+    "/admission/financial-assistance/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/admission/financial-assistance/page-39fafc5f0da0d364.js"
+    ],
+    "/admission/brochure/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/admission/brochure/page-e516d9c41a30e2ee.js"
+    ],
+    "/admission/fra-fee/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/admission/fra-fee/page-fdfc21c4f02c80e5.js"
+    ],
+    "/alumni/committee/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/alumni/committee/page-9dfafb01978e0f22.js"
+    ],
+    "/admission/mms/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/320-40e6fd45bc99451d.js",
+      "static/chunks/app/admission/mms/page-801523ae0484f3a0.js"
+    ],
+    "/alumni/involvement/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/alumni/involvement/page-864313bcf5f15b8f.js"
+    ],
+    "/alumni/meet/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/alumni/meet/page-5eba2303e9552335.js"
+    ],
+    "/admission/mca/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/320-40e6fd45bc99451d.js",
+      "static/chunks/app/admission/mca/page-4c8201de330ad9ab.js"
+    ],
+    "/alumni/network/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/app/alumni/network/page-a8fb8ee9ecd822c9.js"
+    ],
+    "/alumni/registration/form/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/9577-f91e1427a3723698.js",
+      "static/chunks/9585-db0673240a4db14f.js",
+      "static/chunks/6601-5aee717ecaab3f1f.js",
+      "static/chunks/app/alumni/registration/form/page-c7c894a2a49cc696.js"
+    ],
+    "/alumni/registration/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/alumni/registration/page-bf92155b220029cb.js"
+    ],
+    "/alumni/registration/success/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/alumni/registration/success/page-e27f86efc20beae6.js"
+    ],
+    "/alumni/runanubandh/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/alumni/runanubandh/page-6d4f789c3c40b335.js"
+    ],
+    "/alumni/stories/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/alumni/stories/page-b6864855648b577f.js"
+    ],
+    "/apply/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/9577-f91e1427a3723698.js",
+      "static/chunks/9585-db0673240a4db14f.js",
+      "static/chunks/app/apply/page-0b9d8c38d41a9d7d.js"
+    ],
+    "/auth/forgot-password/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/auth/forgot-password/page-1c5ea008ede71551.js"
+    ],
+    "/auth/login/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/2253-44438515da097018.js",
+      "static/chunks/app/auth/login/page-b8c3e7d69a0301e6.js"
+    ],
+    "/auth/signup/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/2253-44438515da097018.js",
+      "static/chunks/app/auth/signup/page-3da7c79e696016fa.js"
+    ],
+    "/campus/facilities/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/campus/facilities/page-8616d45c958ec7f3.js"
+    ],
+    "/campus/hostel/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/campus/hostel/page-c1328974b7f6a295.js"
+    ],
+    "/campus/green/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/campus/green/page-18d2ba21bcc217a9.js"
+    ],
+    "/campus/infrastructure/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/campus/infrastructure/page-280fa6367b2beed1.js"
+    ],
+    "/campus/life/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/campus/life/page-d37631003568aba0.js"
+    ],
+    "/campus/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/campus/page-2f0335e6d0fe0289.js"
+    ],
+    "/campus/security/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/campus/security/page-235b6b4f718f4e56.js"
+    ],
+    "/campus/tour/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/campus/tour/page-e71a7cf016aeb041.js"
+    ],
+    "/campus/transportation/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/campus/transportation/page-d371b1e5f2242cf6.js"
+    ],
+    "/enquiry/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/9577-f91e1427a3723698.js",
+      "static/chunks/9585-db0673240a4db14f.js",
+      "static/chunks/app/enquiry/page-6687afd6d0fb9d46.js"
+    ],
+    "/events/recent/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/events/recent/page-275f25b22600df61.js"
+    ],
+    "/events/upcoming/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/events/upcoming/page-a3afb014113de29b.js"
+    ],
+    "/faculty/mca/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/5329-2b8198c68067e5b4.js",
+      "static/chunks/app/faculty/mca/page-a16c2daeb1a29a50.js"
+    ],
+    "/fra-fee/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/fra-fee/page-aac06a6aca15f201.js"
+    ],
+    "/financial-assistance/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/financial-assistance/page-4148a72f3b80f837.js"
+    ],
+    "/faculty/mms/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/174-7f49755491b5d862.js",
+      "static/chunks/app/faculty/mms/page-1344ca790aa03de5.js"
+    ],
+    "/library/activities/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/9577-f91e1427a3723698.js",
+      "static/chunks/4692-4fce506853e72813.js",
+      "static/chunks/7941-e1f7152b0f2e7e76.js",
+      "static/chunks/app/library/activities/page-f9f5e10fe966ac55.js"
+    ],
+    "/library/committee/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/library/committee/page-2fdf05702df4ed29.js"
+    ],
+    "/gallery/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/9577-f91e1427a3723698.js",
+      "static/chunks/4692-4fce506853e72813.js",
+      "static/chunks/8870-1dfb7a4ca4294250.js",
+      "static/chunks/app/gallery/page-8e445dca15035de2.js"
+    ],
+    "/placement/cell/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/placement/cell/page-8e8ee923ca89a0f5.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/page-4916e06bfa466a3e.js"
+    ],
+    "/placement/enterpreneurship/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/placement/enterpreneurship/page-4a7e805d0e2632a5.js"
+    ],
+    "/placement/guestlecture/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/placement/guestlecture/page-685b8515ff774672.js"
+    ],
+    "/placement/industrial-visits/ikea-2024-25/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/placement/industrial-visits/ikea-2024-25/page-59c3215361020ca3.js"
+    ],
+    "/placement/industrial-visits/manali-2024-25/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/placement/industrial-visits/manali-2024-25/page-7c1e440143e3262c.js"
+    ],
+    "/placement/industrial-visits/mumbai-industries-2021-22/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/placement/industrial-visits/mumbai-industries-2021-22/page-5ead9b74880a419c.js"
+    ],
+    "/admission/enquiry/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/9577-f91e1427a3723698.js",
+      "static/chunks/9585-db0673240a4db14f.js",
+      "static/chunks/app/admission/enquiry/page-a18e7f46f4712abf.js"
+    ],
+    "/placement/industrial-visits/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/placement/industrial-visits/page-8745ef2de64a37e6.js"
+    ],
+    "/placement/industrial-visits/thailand-bangkok-2024-25/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/3063-beaa0cdb8d32032e.js",
+      "static/chunks/app/placement/industrial-visits/thailand-bangkok-2024-25/page-fbe4c22ce0c69726.js"
+    ],
+    "/placement/partners/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/placement/partners/page-12ed2f8c10cda1d3.js"
+    ],
+    "/research/committee/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/research/committee/page-d105f063cfe75144.js"
+    ],
+    "/placement/mous/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/app/placement/mous/page-a48bffcd82a9f98f.js"
+    ],
+    "/research/fdp/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/research/fdp/page-9097405dcf60b625.js"
+    ],
+    "/research/seminars/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/research/seminars/page-ab27528a2a635620.js"
+    ],
+    "/student-life/cultural/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/app/student-life/cultural/page-74476606d08bf576.js"
+    ],
+    "/student-life/co-curricular/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/student-life/co-curricular/page-cd92ab0614c43262.js"
+    ],
+    "/student-life/extra-curricular/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/8234-261ece88ad09d84e.js",
+      "static/chunks/app/student-life/extra-curricular/page-3a4fd366db688a6a.js"
+    ],
+    "/student-life/mentoring-counselling/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/student-life/mentoring-counselling/page-8fb7bb563e19307c.js"
+    ],
+    "/student-life/sscmr-celebrations/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/student-life/sscmr-celebrations/page-3e15d4a525dc0868.js"
+    ],
+    "/student-life/students-newsletters/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/app/student-life/students-newsletters/page-abbcd9dc34f894e0.js"
+    ],
+    "/student-life/sscmr-events/page": [
+      "static/chunks/webpack-a4a78278aadb190f.js",
+      "static/chunks/4bd1b696-5287fb6231079c6a.js",
+      "static/chunks/1684-58c4de2d43f21f3e.js",
+      "static/chunks/main-app-4183648d29c7e26c.js",
+      "static/chunks/95-f678903fdea1b570.js",
+      "static/chunks/4277-4b9b3d4803ab3a40.js",
+      "static/chunks/8079-cf050fab949fecd6.js",
+      "static/chunks/app/student-life/sscmr-events/page-58ace789b6dfcae5.js"
+    ]
+  }
+}
